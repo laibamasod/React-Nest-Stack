@@ -1,0 +1,72 @@
+.black {
+  color: black;
+}
+
+.main-content h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.account-types {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.icon-polygon {
+  position: relative;
+  width: 3.5rem;
+  height: 3.5rem;
+  background-color: var(--contrast);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+  z-index: 1;
+}
+
+.icon-polygon::after {
+  width: 3.3rem;
+  height: 3.3rem;
+  content: '';
+  position: absolute;
+  background-color: white;
+  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+  z-index: 2;
+}
+
+.icon {
+  position: relative;
+  z-index: 3;
+  width: auto;
+  height: auto;
+  padding-top: 0.4rem;
+  color: white;
+}
+
+.icon-polygon-filled {
+  position: relative;
+  width: 3.5rem;
+  height: 3.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+  background-color: var(--contrast);
+}
+
+.focused,
+.card:hover {
+  border: 1px solid var(--contrast);
+  background-color: rgba(6, 63, 187, 0.1);
+  box-shadow:
+    0 2px 3px rgba(241, 232, 232, 0.1),
+    0 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+.card-content {
+  flex: 1;
+  text-align: left;
+}

@@ -1,0 +1,58 @@
+export const chats = [
+  {
+    id: 1,
+    name: 'Esther Howard',
+    message: 'http://www.konmafix.com',
+    time: '10:00 AM',
+    avatar: 'https://mui.com/static/images/avatar/1.jpg',
+  },
+  {
+    id: 2,
+    name: 'Eleanor Pena',
+    message: 'For athletes, high altitude produces two',
+    time: '9:00 AM',
+    avatar: 'https://mui.com/static/images/avatar/2.jpg',
+  },
+  {
+    id: 3,
+    name: 'Jane Cooper',
+    message: 'In the eighteenth century the German',
+    time: '7:00 AM',
+    avatar: 'https://mui.com/static/images/avatar/3.jpg',
+  },
+  {
+    id: 4,
+    name: 'Brooklyn Simmons',
+    message: 'Maxwell’s equations—the foundation',
+    time: '8:00 AM',
+    avatar: 'https://mui.com/static/images/avatar/4.jpg',
+  },
+  {
+    id: 5,
+    name: 'Robert Fox',
+    message: 'The long barrow was built on land previous',
+    time: 'Yesterday',
+    avatar: 'https://mui.com/static/images/avatar/5.jpg',
+  },
+  {
+    id: 6,
+    name: 'Guy Hawkins',
+    message: '077 4252 4776',
+    time: 'Yesterday',
+    avatar: 'https://mui.com/static/images/avatar/6.jpg',
+  },
+  {
+    id: 7,
+    name: 'Cody Fisher',
+    message: 'Barista Drink Latte lit',
+    time: 'Friday',
+    avatar: 'https://mui.com/static/images/avatar/7.jpg',
+  },
+  {
+    id: 8,
+    name: 'Albert Flores',
+    message: 'Dust shelves & knick knacks',
+    time: 'Friday',
+    avatar: '',
+  },
+];
